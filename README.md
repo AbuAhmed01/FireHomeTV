@@ -4,6 +4,7 @@ FireHomeTV is a custom Android/Fire TV home screen built for older Amazon Fire T
 
 It has a clean launcher interface with a customizable app dock, system clock and date, an optional wallpaper, quick access to Fire TV settings, and a home-button watcher that returns the device to FireHome when the Amazon launcher opens.
 
+
 ## Features
 
 - Configurable app dock
@@ -63,8 +64,12 @@ You will need adb on your main computer and connect to the firestick on the same
 ```
 adb connect <IP address of Firestick>:5555
 ```
-Then will have to cd into the directory you have installed the FireHome in you will need to then:
+Then will have to cd into the directory you have installed the FireHome for example `cd ~\Downloads` if its in the downloads folder in you will need to then:
 ```
-adb install -r app-debug.apk
+adb install -r FireHome/app/build/outputs/apk/debug/app-debug.apk
+```
+Next to enable home button detection:
+```
+adb shell pm grant com.farhan.firehome android.permission.READ_LOGS
 ```
 Thats basically it
