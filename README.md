@@ -1,6 +1,6 @@
 # FireHomeTV
 
-FireHomeTV is a custom Android/Fire TV home screen built for older Amazon Fire TV devices.
+FireHomeTV is a custom Android/Fire TV home screen built for older Amazon Fire TV devices. Currently only works with Fire Stick 2nd Gen
 
 It has a clean launcher interface with a customizable app dock, system clock and date, an optional wallpaper, quick access to Fire TV settings, and a home-button watcher that returns the device to FireHome when the Amazon launcher opens.
 
