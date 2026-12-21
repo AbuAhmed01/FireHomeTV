@@ -1,11 +1,12 @@
-# FireHomeTV
+# 🔥FireHomeTV
 
 FireHomeTV is a custom Android/Fire TV home screen built for older Amazon Fire TV devices. Currently only works with Fire Stick 2nd Gen
 
 It has a clean launcher interface with a customizable app dock, system clock and date, an optional wallpaper, quick access to Fire TV settings, and a home-button watcher that returns the device to FireHome when the Amazon launcher opens.
 
 
-## Features
+
+## ✨Features
 
 - Configurable app dock
 - Grid view of installed TV apps
@@ -15,7 +16,9 @@ It has a clean launcher interface with a customizable app dock, system clock and
 - Long-press dock actions for moving or removing apps
 - Automatic launch after device boot
 
-## How it Works
+
+
+## ⚙️How it Works
 
 Fire OS does not allow every app to replace the default launcher. FireHomeTV works around this by monitoring Android system logs for `CATEGORY_HOME` activity and bringing its own `MainActivity` back to the foreground.
 
@@ -28,15 +31,17 @@ The `LogWatcherService`:
 - Automatically starts after boot
 - Suppresses interception briefly when Fire TV Home or Settings is opened intentionally
 
+
+
 ## App Dock
 
 The dock contains a default set of apps:
 
-- YouTube
-- Netflix
-- Amazon Video
-- Steam Link
-- AnExplorer
+- ▶️ YouTube
+- 🎬 Netflix
+- 📦 Amazon Video
+- 🎮 Steam Link
+- 📂 AnExplorer
 
 Open **All apps**, then long-press or hold OK on an app to add or remove it from the dock.
 
@@ -49,7 +54,10 @@ Long-press an existing dock item to:
 
 Dock choices are saved locally using `SharedPreferences`.
 
-## Wallpaper
+
+
+    
+## 🖼️ Wallpaper
 
 Place an image named `firehome.jpg` in the device's external storage root:
 
@@ -58,7 +66,9 @@ Place an image named `firehome.jpg` in the device's external storage root:
 ```
 
 
-## Installation guide
+
+
+## 🛠️Installation guide
 
 You will need adb on your main computer and connect to the firestick on the same network using
 ```
